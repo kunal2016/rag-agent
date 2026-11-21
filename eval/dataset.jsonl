@@ -1,0 +1,2 @@
+{"question": "What is this project about?", "expected_source": "data/intro.md"}
+{"question": "What vector store does it use by default?", "expected_source": "data/intro.md"}

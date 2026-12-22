@@ -21,7 +21,7 @@ First run downloads the embedding model (~130 MB), so give it a minute.
 ## Architecture
 user -> agent (LLM, may call tools) <-> retrieve_docs (vector search) -> grounded, cited answer
 
-## Switch to pgvector (earns the Postgres keyword)
+## Switch to pgvector (PostgreSQL)
 Set `VECTOR_STORE=pgvector` in `.env`, start Postgres with `docker compose up db`,
 then re-run ingestion.
 
